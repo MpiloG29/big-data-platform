@@ -1,2 +1,13 @@
-# big-data-platform
-End-to-end big data platform with complete data pipeline orchestration. Features real-time processing (Kafka/Spark Streaming), batch workflows (Airflow/Spark), data lake (MinIO), warehouse (ClickHouse), monitoring (Grafana/Prometheus), and containerization (Docker). Production-ready with full CI/CD, data quality, and visualization capabilities.
+# Big Data Platform
+
+A complete, containerized big data platform for building scalable data pipelines. This project demonstrates modern data engineering practices with real-world tools and architectures.
+
+## Features
+- Real-time data streaming with Apache Kafka
+- Stream/batch processing with Apache Spark
+- Workflow orchestration with Apache Airflow
+- Data lake storage with MinIO (S3-compatible)
+- Analytics warehouse with ClickHouse
+- Monitoring with Grafana & Prometheus
+- Containerized with Docker Compose
+- Jupyter notebooks for analysis
