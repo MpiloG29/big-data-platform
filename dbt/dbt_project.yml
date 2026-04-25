@@ -1,0 +1,20 @@
+name: big_data_platform
+version: "1.0.0"
+config-version: 2
+
+profile: big_data_platform
+
+model-paths:
+  - models
+
+clean-targets:
+  - target
+  - dbt_packages
+  - logs
+
+models:
+  big_data_platform:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

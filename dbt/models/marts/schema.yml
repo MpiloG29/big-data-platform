@@ -1,0 +1,24 @@
+version: 2
+
+models:
+  - name: device_health_summary
+    description: Curated hourly device health model for BI and downstream analytics.
+    columns:
+      - name: metric_hour
+        tests:
+          - not_null
+      - name: device_id
+        tests:
+          - not_null
+      - name: event_type
+        tests:
+          - not_null
+          - accepted_values:
+              values: ["temperature", "humidity", "pressure"]
+      - name: location
+        tests:
+          - not_null
+      - name: health_status
+        tests:
+          - accepted_values:
+              values: ["healthy", "warning", "critical"]

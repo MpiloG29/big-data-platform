@@ -1,0 +1,14 @@
+big_data_platform:
+  target: dev
+  outputs:
+    dev:
+      type: clickhouse
+      schema: analytics
+      host: clickhouse
+      port: 8123
+      user: default
+      password: "clickhouse"
+      secure: false
+      verify: false
+      retries: 1
+      cluster_mode: false

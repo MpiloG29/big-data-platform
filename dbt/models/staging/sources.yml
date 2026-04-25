@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: analytics
+    database: analytics
+    schema: analytics
+    tables:
+      - name: device_metrics
+        description: Aggregated device metrics written by the Spark streaming job.
